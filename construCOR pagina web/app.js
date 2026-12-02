@@ -258,10 +258,10 @@
       });
     });
 
-    // Rubro cards -> pre-fill builder & scroll
-    document.querySelectorAll('.rubro-card__action[data-rubro]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const rubro = btn.getAttribute('data-rubro');
+    // Rubro cards -> pre-fill builder & scroll when clicking anywhere on card or button
+    document.querySelectorAll('.rubro-card[data-rubro]').forEach((card) => {
+      card.addEventListener('click', () => {
+        const rubro = card.getAttribute('data-rubro');
         if (rubro) {
           appendToMaterials(`Consulta sobre ${rubro}: `);
         }

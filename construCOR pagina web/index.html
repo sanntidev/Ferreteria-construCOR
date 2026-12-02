@@ -165,11 +165,13 @@
   <main id="contenido-principal">
     <!-- Hero Principal -->
     <section class="hero" aria-labelledby="hero-title">
+      <img src="assets/img/hero-ferreteria.jpg" alt="" aria-hidden="true" class="hero__bg-img" fetchpriority="high">
+      <div class="hero__overlay" aria-hidden="true"></div>
       <div class="container hero__grid">
         <div class="hero__content">
           <div class="hero__eyebrow">
-            <span class="badge badge--accent">Santiago del Estero Capital</span>
-            <span class="badge badge--dark" id="hero-status-badge">Av. Aguirre Sur 2346</span>
+            <span class="badge badge--hero-accent">Santiago del Estero Capital</span>
+            <span class="badge badge--hero-glass" id="hero-status-badge">Av. Aguirre Sur 2346</span>
           </div>
 
           <h1 id="hero-title" class="hero__title">
@@ -188,7 +190,7 @@
               <span>Consultar stock o pedir presupuesto</span>
             </a>
 
-            <a href="#presupuesto" class="btn btn--secondary btn--lg">
+            <a href="#presupuesto" class="btn btn--outline-light btn--lg">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M9 11l3 3L22 4"/>
                 <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
@@ -288,93 +290,118 @@
         </div>
 
         <div class="rubros-grid">
-          <article class="rubro-card">
-            <div class="rubro-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="14" width="9" height="6" rx="1"/>
-                <rect x="13" y="14" width="9" height="6" rx="1"/>
-                <rect x="7" y="8" width="10" height="6" rx="1"/>
-                <path d="M4 20h16"/>
-              </svg>
+          <article class="rubro-card" data-rubro="Materiales de Construcción (cemento, cal, áridos, hierro, ladrillos)">
+            <div class="rubro-card__media">
+              <img
+                src="assets/img/rubro-construccion.jpg"
+                alt="Bolsas de cemento apiladas y materiales de construcción en depósito"
+                loading="lazy"
+                class="rubro-card__img rubro-card__img--bottom"
+              >
+              <span class="rubro-card__tag">Obra gruesa</span>
             </div>
-            <h3 class="rubro-card__title">Materiales de Construcción</h3>
-            <p class="rubro-card__desc">Cemento, cal, áridos, hierro, ladrillos y todo lo esencial para cimientos, mampostería y losas.</p>
-            <button type="button" class="rubro-card__action" data-rubro="Materiales de Construcción (cemento, cal, áridos, hierro, ladrillos)">
-              Consultar este rubro →
-            </button>
+            <div class="rubro-card__body">
+              <h3 class="rubro-card__title">Materiales de Construcción</h3>
+              <p class="rubro-card__desc">Cemento, cal, áridos, hierro, ladrillos y todo lo esencial para cimientos, mampostería y losas.</p>
+              <button type="button" class="rubro-card__action" data-rubro="Materiales de Construcción (cemento, cal, áridos, hierro, ladrillos)">
+                Consultar este rubro →
+              </button>
+            </div>
           </article>
 
-          <article class="rubro-card">
-            <div class="rubro-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-              </svg>
+          <article class="rubro-card" data-rubro="Ferretería Industrial y Manual (herramientas eléctricas, discos, mechas, fijaciones)">
+            <div class="rubro-card__media">
+              <img
+                src="assets/img/rubro-herramientas.jpg"
+                alt="Taladro inalámbrico, mechas, llaves y herramientas manuales de ferretería"
+                loading="lazy"
+                class="rubro-card__img"
+              >
+              <span class="rubro-card__tag">Herramientas</span>
             </div>
-            <h3 class="rubro-card__title">Ferretería Industrial y Manual</h3>
-            <p class="rubro-card__desc">Herramientas eléctricas, discos de corte y desbaste, mechas, bulonería y fijaciones de alta resistencia.</p>
-            <button type="button" class="rubro-card__action" data-rubro="Ferretería Industrial y Manual (herramientas eléctricas, discos, mechas, fijaciones)">
-              Consultar este rubro →
-            </button>
+            <div class="rubro-card__body">
+              <h3 class="rubro-card__title">Ferretería Industrial y Manual</h3>
+              <p class="rubro-card__desc">Herramientas eléctricas, discos de corte y desbaste, mechas, bulonería y fijaciones de alta resistencia.</p>
+              <button type="button" class="rubro-card__action" data-rubro="Ferretería Industrial y Manual (herramientas eléctricas, discos, mechas, fijaciones)">
+                Consultar este rubro →
+              </button>
+            </div>
           </article>
 
-          <article class="rubro-card">
-            <div class="rubro-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 14h6v6H4z"/>
-                <path d="M10 17h4a4 4 0 0 0 4-4V5"/>
-                <path d="M15 5h6"/>
-                <path d="M12 2v4"/>
-                <path d="M7 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/>
-              </svg>
+          <article class="rubro-card" data-rubro="Sanitarios y Plomería (cañerías termofusión, grifería, tanques, bombas)">
+            <div class="rubro-card__media">
+              <img
+                src="assets/img/rubro-sanitarios.jpg"
+                alt="Cañerías sanitarias de PVC y conexiones de plomería para obra"
+                loading="lazy"
+                class="rubro-card__img"
+              >
+              <span class="rubro-card__tag">Plomería</span>
             </div>
-            <h3 class="rubro-card__title">Sanitarios y Plomería</h3>
-            <p class="rubro-card__desc">Cañerías de termofusión, desagües, grifería, tanques de agua, bombas presurizadoras y accesorios.</p>
-            <button type="button" class="rubro-card__action" data-rubro="Sanitarios y Plomería (cañerías termofusión, grifería, tanques, bombas)">
-              Consultar este rubro →
-            </button>
+            <div class="rubro-card__body">
+              <h3 class="rubro-card__title">Sanitarios y Plomería</h3>
+              <p class="rubro-card__desc">Cañerías de termofusión, desagües, grifería, tanques de agua, bombas presurizadoras y accesorios.</p>
+              <button type="button" class="rubro-card__action" data-rubro="Sanitarios y Plomería (cañerías termofusión, grifería, tanques, bombas)">
+                Consultar este rubro →
+              </button>
+            </div>
           </article>
 
-          <article class="rubro-card">
-            <div class="rubro-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-              </svg>
+          <article class="rubro-card" data-rubro="Electricidad e Iluminación (cables normalizados, térmicas, tableros, LED)">
+            <div class="rubro-card__media">
+              <img
+                src="assets/img/rubro-electricidad.jpg"
+                alt="Tablero eléctrico con llaves térmicas, disyuntores y cableado normalizado"
+                loading="lazy"
+                class="rubro-card__img rubro-card__img--upper"
+              >
+              <span class="rubro-card__tag">Electricidad</span>
             </div>
-            <h3 class="rubro-card__title">Electricidad e Iluminación</h3>
-            <p class="rubro-card__desc">Cables normalizados, llaves térmicas, disyuntores, tableros, caños corrugados e iluminación LED.</p>
-            <button type="button" class="rubro-card__action" data-rubro="Electricidad e Iluminación (cables normalizados, térmicas, tableros, LED)">
-              Consultar este rubro →
-            </button>
+            <div class="rubro-card__body">
+              <h3 class="rubro-card__title">Electricidad e Iluminación</h3>
+              <p class="rubro-card__desc">Cables normalizados, llaves térmicas, disyuntores, tableros, caños corrugados e iluminación LED.</p>
+              <button type="button" class="rubro-card__action" data-rubro="Electricidad e Iluminación (cables normalizados, térmicas, tableros, LED)">
+                Consultar este rubro →
+              </button>
+            </div>
           </article>
 
-          <article class="rubro-card">
-            <div class="rubro-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19 3H5a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"/>
-                <path d="M10 10v4a2 2 0 0 0 2 2v5"/>
-                <path d="M21 6h1v4l-10 2"/>
-              </svg>
+          <article class="rubro-card" data-rubro="Pinturería e Impermeabilizantes (látex interior/exterior, membranas, enduidos)">
+            <div class="rubro-card__media">
+              <img
+                src="assets/img/rubro-pintureria.jpg"
+                alt="Latas de pintura látex, rodillos, bandeja y pinceles para terminación de obra"
+                loading="lazy"
+                class="rubro-card__img rubro-card__img--bottom"
+              >
+              <span class="rubro-card__tag">Terminaciones</span>
             </div>
-            <h3 class="rubro-card__title">Pinturería e Impermeabilizantes</h3>
-            <p class="rubro-card__desc">Látex interior y exterior, membranas líquidas y asfálticas, enduidos, fijadores, pinceles y rodillos.</p>
-            <button type="button" class="rubro-card__action" data-rubro="Pinturería e Impermeabilizantes (látex interior/exterior, membranas, enduidos)">
-              Consultar este rubro →
-            </button>
+            <div class="rubro-card__body">
+              <h3 class="rubro-card__title">Pinturería e Impermeabilizantes</h3>
+              <p class="rubro-card__desc">Látex interior y exterior, membranas líquidas y asfálticas, enduidos, fijadores, pinceles y rodillos.</p>
+              <button type="button" class="rubro-card__action" data-rubro="Pinturería e Impermeabilizantes (látex interior/exterior, membranas, enduidos)">
+                Consultar este rubro →
+              </button>
+            </div>
           </article>
 
-          <article class="rubro-card">
-            <div class="rubro-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 15a8 8 0 0 1 16 0v2H4v-2z"/>
-                <path d="M2 17h20"/>
-                <path d="M12 7v5"/>
-              </svg>
+          <article class="rubro-card" data-rubro="Seguridad e Indumentaria (botines, guantes, cascos, protección)">
+            <div class="rubro-card__media">
+              <img
+                src="assets/img/rubro-seguridad.jpg"
+                alt="Casco de seguridad y guantes de trabajo para protección en obra"
+                loading="lazy"
+                class="rubro-card__img"
+              >
+              <span class="rubro-card__tag">Seguridad EPI</span>
             </div>
-            <h3 class="rubro-card__title">Seguridad e Indumentaria</h3>
-            <p class="rubro-card__desc">Botines de seguridad, guantes de trabajo, cascos, antiparras, protectores auditivos e indumentaria.</p>
-            <button type="button" class="rubro-card__action" data-rubro="Seguridad e Indumentaria (botines, guantes, cascos, protección)">
-              Consultar este rubro →
-            </button>
+            <div class="rubro-card__body">
+              <h3 class="rubro-card__title">Seguridad e Indumentaria</h3>
+              <p class="rubro-card__desc">Botines de seguridad, guantes de trabajo, cascos, antiparras, protectores auditivos e indumentaria.</p>
+              <button type="button" class="rubro-card__action" data-rubro="Seguridad e Indumentaria (botines, guantes, cascos, protección)">
+                Consultar este rubro →
+              </button>
+            </div>
           </article>
         </div>
       </div>
@@ -536,55 +563,57 @@
           <h2 id="benefits-title" class="section-title section-title--light">Beneficios para Obras y Particulares</h2>
         </div>
 
-        <div class="benefits-grid">
-          <article class="benefit-card">
-            <div class="benefit-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="1" y="3" width="15" height="13"/>
-                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
-                <circle cx="5.5" cy="18.5" r="2.5"/>
-                <circle cx="18.5" cy="18.5" r="2.5"/>
-              </svg>
-            </div>
-            <h3 class="benefit-card__title">Entrega a domicilio y envío a obra</h3>
-            <p class="benefit-card__desc">
-              Coordinamos entregas rápidas en Santiago del Estero para que recibas los materiales directo en tu obra o domicilio sin perder tiempo.
-            </p>
-          </article>
+        <div class="benefits-split">
+          <figure class="benefits-media">
+            <img
+              src="assets/img/obra-despacho.jpg"
+              alt="Camión en dársena de carga preparando despacho de materiales para entrega a obra"
+              loading="lazy"
+              class="benefits-media__img"
+            >
+            <figcaption class="benefits-media__caption">
+              <span class="benefits-media__badge">Despacho y Logística</span>
+              <strong>Carga y envío coordinado directo a tu obra o domicilio en Santiago del Estero</strong>
+            </figcaption>
+          </figure>
 
-          <article class="benefit-card">
-            <div class="benefit-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                <circle cx="9" cy="7" r="4"/>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-              </svg>
-            </div>
-            <h3 class="benefit-card__title">Presupuesto rápido y asesoramiento en mostrador</h3>
-            <p class="benefit-card__desc">
-              Atención sin intermediarios por WhatsApp, teléfono o en nuestro local de Av. Aguirre Sur 2346 para resolver dudas técnicas al instante.
-            </p>
-          </article>
+          <div class="benefits-list">
+            <article class="benefit-item">
+              <span class="benefit-item__num" aria-hidden="true">01</span>
+              <div class="benefit-item__body">
+                <h3 class="benefit-card__title">Entrega a domicilio y envío a obra</h3>
+                <p class="benefit-card__desc">
+                  Coordinamos entregas rápidas en Santiago del Estero para que recibas los materiales directo en tu obra o domicilio sin perder tiempo.
+                </p>
+              </div>
+            </article>
 
-          <article class="benefit-card">
-            <div class="benefit-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
-                <line x1="1" y1="10" x2="23" y2="10"/>
-              </svg>
-            </div>
-            <h3 class="benefit-card__title">Todos los medios de pago</h3>
-            <p class="benefit-card__desc">
-              Pagá en tienda o coordinando tu pedido con <strong>tarjetas de débito y crédito</strong>, <strong>Tarjeta Sol</strong>, transferencias bancarias y efectivo.
-            </p>
-            <div class="payment-badges" aria-label="Medios de pago aceptados">
-              <span class="pay-badge pay-badge--highlight">Tarjeta Sol</span>
-              <span class="pay-badge">Tarjetas</span>
-              <span class="pay-badge">Transferencias</span>
-              <span class="pay-badge">Efectivo</span>
-            </div>
-          </article>
+            <article class="benefit-item">
+              <span class="benefit-item__num" aria-hidden="true">02</span>
+              <div class="benefit-item__body">
+                <h3 class="benefit-card__title">Presupuesto rápido y asesoramiento en mostrador</h3>
+                <p class="benefit-card__desc">
+                  Atención sin intermediarios por WhatsApp, teléfono o en nuestro local de Av. Aguirre Sur 2346 para resolver dudas técnicas al instante.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-item">
+              <span class="benefit-item__num" aria-hidden="true">03</span>
+              <div class="benefit-item__body">
+                <h3 class="benefit-card__title">Todos los medios de pago</h3>
+                <p class="benefit-card__desc">
+                  Pagá en tienda o coordinando tu pedido con <strong>tarjetas de débito y crédito</strong>, <strong>Tarjeta Sol</strong>, transferencias bancarias y efectivo.
+                </p>
+                <div class="payment-badges" aria-label="Medios de pago aceptados">
+                  <span class="pay-badge pay-badge--highlight">Tarjeta Sol</span>
+                  <span class="pay-badge">Tarjetas</span>
+                  <span class="pay-badge">Transferencias</span>
+                  <span class="pay-badge">Efectivo</span>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -670,19 +699,38 @@
             </div>
           </div>
 
-          <div class="map-card">
-            <div class="map-card__frame-wrap">
-              <iframe
-                title="Mapa de ubicación de ConstruCOR en Av. Aguirre Sur 2346, Santiago del Estero"
-                src="https://maps.google.com/maps?q=Av.+Aguirre+Sur+2346,+Santiago+del+Estero,+Argentina&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          <div class="location-visuals">
+            <figure class="storefront-card">
+              <img
+                src="assets/img/frente-construcor.jpg"
+                alt="Atención en mostrador y estanterías de ConstruCOR en Av. Aguirre Sur 2346"
                 loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                allowfullscreen
-              ></iframe>
-            </div>
-            <div class="map-card__caption">
-              <span><strong>ConstruCOR</strong> · Av. Aguirre Sur 2346, G4200 Santiago del Estero Capital</span>
-              <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Aguirre+Sur+2346,+Santiago+del+Estero,+Argentina" target="_blank" rel="noopener noreferrer">Cómo llegar →</a>
+                class="storefront-card__img"
+                onerror="this.onerror=null;this.src='assets/img/hero-ferreteria.jpg';"
+              >
+              <figcaption class="storefront-card__caption">
+                <span class="storefront-card__badge">Nuestro local</span>
+                <div>
+                  <strong>ConstruCOR · Av. Aguirre Sur 2346</strong>
+                  <span>Asesoramiento en mostrador y retiro inmediato</span>
+                </div>
+              </figcaption>
+            </figure>
+
+            <div class="map-card">
+              <div class="map-card__frame-wrap">
+                <iframe
+                  title="Mapa de ubicación de ConstruCOR en Av. Aguirre Sur 2346, Santiago del Estero"
+                  src="https://maps.google.com/maps?q=Av.+Aguirre+Sur+2346,+Santiago+del+Estero,+Argentina&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="map-card__caption">
+                <span><strong>ConstruCOR</strong> · Av. Aguirre Sur 2346, G4200 Santiago del Estero Capital</span>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Aguirre+Sur+2346,+Santiago+del+Estero,+Argentina" target="_blank" rel="noopener noreferrer">Cómo llegar →</a>
+              </div>
             </div>
           </div>
         </div>
